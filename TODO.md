@@ -1,0 +1,7 @@
+- [ ] Change app/overview/pag.tsx to server component: remove "use client", import data from JSON, pass data to chart components
+- [ ] Update SalesOverviewChart.tsx: accept salesData prop, remove useEffect fetch
+- [ ] Update CategoryDistributionCart.tsx: accept categories prop, remove fetch
+- [ ] Update OrderDistributionChart.tsx: accept orderStatus prop, remove fetch
+- [ ] Update ProductPerformanceChart.tsx: accept productPerformance prop, remove fetch
+- [ ] Change app/products/page.tsx to server component: remove "use client", import data, pass products to ProductsTable
+- [ ] Update ProductsTable.tsx: accept products prop, remove import and useState
